@@ -12,6 +12,9 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "Напиши /help щоб побачити мої ковбойські команди."
     )
 
+
+
+
 # /help
 async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
