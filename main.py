@@ -4,6 +4,9 @@ import random
 
 TOKEN = "8654471670:AAHhXLeZEN5jdMhaIJMATuTGdnf-8WQBjGM"
 
+
+
+
 # /start
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
